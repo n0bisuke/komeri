@@ -2796,18 +2796,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8018"
  },
  {
-  "id": "0218",
-  "name": "コメリハード＆グリーン鶴岡店",
-  "brand": "コメリハード＆グリーン",
-  "address": "山形県鶴岡市余慶町１－１",
-  "prefecture": "山形県",
-  "tel": "0235-24-3747",
-  "lat": 38.7453057,
-  "lon": 139.8312486,
-  "goo": "https://goo.gl/maps/mxdCxmicmGTxKkfm7",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0218"
- },
- {
   "id": "4038",
   "name": "コメリＰＲＯ鶴岡店",
   "brand": "コメリPRO",
@@ -2818,6 +2806,18 @@
   "lon": 139.8307484,
   "goo": "https://goo.gl/maps/EkZKpgchACeDB7c1A",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4038"
+ },
+ {
+  "id": "0218",
+  "name": "コメリハード＆グリーン鶴岡店",
+  "brand": "コメリハード＆グリーン",
+  "address": "山形県鶴岡市余慶町１－１",
+  "prefecture": "山形県",
+  "tel": "0235-24-3747",
+  "lat": 38.7453057,
+  "lon": 139.8312486,
+  "goo": "https://goo.gl/maps/mxdCxmicmGTxKkfm7",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0218"
  },
  {
   "id": "0645",
@@ -3210,8 +3210,8 @@
   "address": "福島県田村市船引町船引宮ノ前７７－２",
   "prefecture": "福島県",
   "tel": "0247-81-1067",
-  "lat": 37.2866017,
-  "lon": 140.6451108,
+  "lat": 37.287372,
+  "lon": 140.6432744,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1896"
  },
@@ -6072,18 +6072,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1886"
  },
  {
-  "id": "1138",
-  "name": "コメリパワー中野店",
-  "brand": "コメリパワー",
-  "address": "長野県中野市一本木宮前２２１",
-  "prefecture": "長野県",
-  "tel": "0269-24-6053",
-  "lat": 36.7574961,
-  "lon": 138.372034,
-  "goo": "https://goo.gl/maps/2r3piDeLDEWyLSWK7",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1138"
- },
- {
   "id": "8208",
   "name": "コメリリフォーム中野店",
   "brand": "コメリリフォーム",
@@ -6094,6 +6082,18 @@
   "lon": 138.3720336,
   "goo": "https://goo.gl/maps/LaGQNfYcvuwEtzty8",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8208"
+ },
+ {
+  "id": "1138",
+  "name": "コメリパワー中野店",
+  "brand": "コメリパワー",
+  "address": "長野県中野市一本木宮前２２１",
+  "prefecture": "長野県",
+  "tel": "0269-24-6053",
+  "lat": 36.7574961,
+  "lon": 138.372034,
+  "goo": "https://goo.gl/maps/2r3piDeLDEWyLSWK7",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1138"
  },
  {
   "id": "1757",
@@ -12012,18 +12012,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1459"
  },
  {
-  "id": "1134",
-  "name": "コメリパワー栗東店",
-  "brand": "コメリパワー",
-  "address": "滋賀県栗東市下鈎４１－１",
-  "prefecture": "滋賀県",
-  "tel": "077-554-8611",
-  "lat": 35.0274889,
-  "lon": 135.9886617,
-  "goo": "https://goo.gl/maps/JHkDiff4jedxSxuL6",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1134"
- },
- {
   "id": "8509",
   "name": "コメリリフォーム栗東店",
   "brand": "コメリリフォーム",
@@ -12034,6 +12022,18 @@
   "lon": 135.989613,
   "goo": "https://goo.gl/maps/VzHnePTw9zPJNCMx9",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8509"
+ },
+ {
+  "id": "1134",
+  "name": "コメリパワー栗東店",
+  "brand": "コメリパワー",
+  "address": "滋賀県栗東市下鈎４１－１",
+  "prefecture": "滋賀県",
+  "tel": "077-554-8611",
+  "lat": 35.0274889,
+  "lon": 135.9886617,
+  "goo": "https://goo.gl/maps/JHkDiff4jedxSxuL6",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1134"
  },
  {
   "id": "5505",
@@ -12168,18 +12168,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1522"
  },
  {
-  "id": "4009",
-  "name": "コメリパワー平群店",
-  "brand": "コメリパワー",
-  "address": "奈良県生駒郡平群町大字椿井２４番地",
-  "prefecture": "奈良県",
-  "tel": "0745-49-0711",
-  "lat": 34.6184951,
-  "lon": 135.7103294,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4009"
- },
- {
   "id": "8526",
   "name": "コメリリフォーム平群店",
   "brand": "コメリリフォーム",
@@ -12190,6 +12178,18 @@
   "lon": 135.7103294,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8526"
+ },
+ {
+  "id": "4009",
+  "name": "コメリパワー平群店",
+  "brand": "コメリパワー",
+  "address": "奈良県生駒郡平群町大字椿井２４番地",
+  "prefecture": "奈良県",
+  "tel": "0745-49-0711",
+  "lat": 34.6184951,
+  "lon": 135.7103294,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4009"
  },
  {
   "id": "0817",
@@ -16782,8 +16782,8 @@
   "address": "宮崎県日向市財光寺１６７９番地",
   "prefecture": "宮崎県",
   "tel": "0982-50-1198",
-  "lat": 32.405528,
-  "lon": 131.627631,
+  "lat": 32.4055287,
+  "lon": 131.6276573,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8814"
  },
