@@ -6072,18 +6072,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1886"
  },
  {
-  "id": "8208",
-  "name": "コメリリフォーム中野店",
-  "brand": "コメリリフォーム",
-  "address": "長野県中野市大字一本木宮前２２１",
-  "prefecture": "長野県",
-  "tel": "0269-24-6055",
-  "lat": 36.7575135,
-  "lon": 138.3720336,
-  "goo": "https://goo.gl/maps/LaGQNfYcvuwEtzty8",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8208"
- },
- {
   "id": "1138",
   "name": "コメリパワー中野店",
   "brand": "コメリパワー",
@@ -6094,6 +6082,18 @@
   "lon": 138.372034,
   "goo": "https://goo.gl/maps/2r3piDeLDEWyLSWK7",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1138"
+ },
+ {
+  "id": "8208",
+  "name": "コメリリフォーム中野店",
+  "brand": "コメリリフォーム",
+  "address": "長野県中野市大字一本木宮前２２１",
+  "prefecture": "長野県",
+  "tel": "0269-24-6055",
+  "lat": 36.7575135,
+  "lon": 138.3720336,
+  "goo": "https://goo.gl/maps/LaGQNfYcvuwEtzty8",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8208"
  },
  {
   "id": "1757",
@@ -12012,18 +12012,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1459"
  },
  {
-  "id": "8509",
-  "name": "コメリリフォーム栗東店",
-  "brand": "コメリリフォーム",
-  "address": "滋賀県栗東市下鈎４１－１",
-  "prefecture": "滋賀県",
-  "tel": "077-554-8614",
-  "lat": 35.0270997,
-  "lon": 135.989613,
-  "goo": "https://goo.gl/maps/VzHnePTw9zPJNCMx9",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8509"
- },
- {
   "id": "1134",
   "name": "コメリパワー栗東店",
   "brand": "コメリパワー",
@@ -12034,6 +12022,18 @@
   "lon": 135.9886617,
   "goo": "https://goo.gl/maps/JHkDiff4jedxSxuL6",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1134"
+ },
+ {
+  "id": "8509",
+  "name": "コメリリフォーム栗東店",
+  "brand": "コメリリフォーム",
+  "address": "滋賀県栗東市下鈎４１－１",
+  "prefecture": "滋賀県",
+  "tel": "077-554-8614",
+  "lat": 35.0270997,
+  "lon": 135.989613,
+  "goo": "https://goo.gl/maps/VzHnePTw9zPJNCMx9",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8509"
  },
  {
   "id": "5505",
@@ -12168,18 +12168,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1522"
  },
  {
-  "id": "8526",
-  "name": "コメリリフォーム平群店",
-  "brand": "コメリリフォーム",
-  "address": "奈良県生駒郡平群町大字椿井２４番地",
-  "prefecture": "奈良県",
-  "tel": "0745-49-0729",
-  "lat": 34.6184951,
-  "lon": 135.7103294,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8526"
- },
- {
   "id": "4009",
   "name": "コメリパワー平群店",
   "brand": "コメリパワー",
@@ -12190,6 +12178,18 @@
   "lon": 135.7103294,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4009"
+ },
+ {
+  "id": "8526",
+  "name": "コメリリフォーム平群店",
+  "brand": "コメリリフォーム",
+  "address": "奈良県生駒郡平群町大字椿井２４番地",
+  "prefecture": "奈良県",
+  "tel": "0745-49-0729",
+  "lat": 34.6184951,
+  "lon": 135.7103294,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8526"
  },
  {
   "id": "0817",
