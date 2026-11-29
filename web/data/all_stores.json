@@ -528,18 +528,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1422"
  },
  {
-  "id": "1050",
-  "name": "コメリパワー五所川原店",
-  "brand": "コメリパワー",
-  "address": "青森県五所川原市唐笠柳字藤巻７１４",
-  "prefecture": "青森県",
-  "tel": "0173-38-1611",
-  "lat": 40.7973467,
-  "lon": 140.4612767,
-  "goo": "https://goo.gl/maps/AywQuJR7C9CSayAc9",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1050"
- },
- {
   "id": "8106",
   "name": "コメリリフォーム五所川原店",
   "brand": "コメリリフォーム",
@@ -550,6 +538,18 @@
   "lon": 140.4613081,
   "goo": "https://goo.gl/maps/dLM8cunhQCPoNs7w7",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8106"
+ },
+ {
+  "id": "1050",
+  "name": "コメリパワー五所川原店",
+  "brand": "コメリパワー",
+  "address": "青森県五所川原市唐笠柳字藤巻７１４",
+  "prefecture": "青森県",
+  "tel": "0173-38-1611",
+  "lat": 40.7973467,
+  "lon": 140.4612767,
+  "goo": "https://goo.gl/maps/AywQuJR7C9CSayAc9",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1050"
  },
  {
   "id": "1630",
@@ -1020,18 +1020,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4058"
  },
  {
-  "id": "8116",
-  "name": "コメリリフォーム雫石店",
-  "brand": "コメリリフォーム",
-  "address": "岩手県岩手郡雫石町千刈田９０番地２",
-  "prefecture": "岩手県",
-  "tel": "019-691-1355",
-  "lat": 39.696454,
-  "lon": 140.977613,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8116"
- },
- {
   "id": "1153",
   "name": "コメリハード＆グリーン雫石店",
   "brand": "コメリハード＆グリーン",
@@ -1042,6 +1030,18 @@
   "lon": 140.9769588,
   "goo": "https://goo.gl/maps/MfW2Qubsri3k78M78",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1153"
+ },
+ {
+  "id": "8116",
+  "name": "コメリリフォーム雫石店",
+  "brand": "コメリリフォーム",
+  "address": "岩手県岩手郡雫石町千刈田９０番地２",
+  "prefecture": "岩手県",
+  "tel": "019-691-1355",
+  "lat": 39.696454,
+  "lon": 140.977613,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8116"
  },
  {
   "id": "1333",
@@ -1140,18 +1140,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1288"
  },
  {
-  "id": "1092",
-  "name": "コメリパワー北上店",
-  "brand": "コメリパワー",
-  "address": "岩手県北上市藤沢１７地割７２－２",
-  "prefecture": "岩手県",
-  "tel": "0197-64-5553",
-  "lat": 39.3125153,
-  "lon": 141.1023779,
-  "goo": "https://goo.gl/maps/LtfEvNp9pknaMwqq7",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1092"
- },
- {
   "id": "8108",
   "name": "コメリリフォーム北上店",
   "brand": "コメリリフォーム",
@@ -1162,6 +1150,18 @@
   "lon": 141.1020946,
   "goo": "https://goo.gl/maps/cYbvsfDjhHLfABvH9",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8108"
+ },
+ {
+  "id": "1092",
+  "name": "コメリパワー北上店",
+  "brand": "コメリパワー",
+  "address": "岩手県北上市藤沢１７地割７２－２",
+  "prefecture": "岩手県",
+  "tel": "0197-64-5553",
+  "lat": 39.3125153,
+  "lon": 141.1023779,
+  "goo": "https://goo.gl/maps/LtfEvNp9pknaMwqq7",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1092"
  },
  {
   "id": "1580",
@@ -1296,18 +1296,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0292"
  },
  {
-  "id": "0291",
-  "name": "コメリハード＆グリーン一関店",
-  "brand": "コメリハード＆グリーン",
-  "address": "岩手県一関市上日照４番３２号",
-  "prefecture": "岩手県",
-  "tel": "0191-31-3211",
-  "lat": 38.9394747,
-  "lon": 141.1354079,
-  "goo": "https://goo.gl/maps/xxcawAWrWtSu7csU9",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0291"
- },
- {
   "id": "8101",
   "name": "コメリリフォーム一関店",
   "brand": "コメリリフォーム",
@@ -1318,6 +1306,18 @@
   "lon": 141.135384,
   "goo": "https://goo.gl/maps/78jdJaUrBm34Mwkv5",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8101"
+ },
+ {
+  "id": "0291",
+  "name": "コメリハード＆グリーン一関店",
+  "brand": "コメリハード＆グリーン",
+  "address": "岩手県一関市上日照４番３２号",
+  "prefecture": "岩手県",
+  "tel": "0191-31-3211",
+  "lat": 38.9394747,
+  "lon": 141.1354079,
+  "goo": "https://goo.gl/maps/xxcawAWrWtSu7csU9",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0291"
  },
  {
   "id": "1334",
@@ -1728,18 +1728,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1782"
  },
  {
-  "id": "8156",
-  "name": "コメリリフォーム角館店",
-  "brand": "コメリリフォーム",
-  "address": "",
-  "prefecture": "岩手県",
-  "tel": "",
-  "lat": null,
-  "lon": null,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8156"
- },
- {
   "id": "1006",
   "name": "コメリパワー角館店",
   "brand": "コメリパワー",
@@ -1750,6 +1738,18 @@
   "lon": 140.5730484,
   "goo": "https://goo.gl/maps/sf5qXsiDfFNtYgJx7",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1006"
+ },
+ {
+  "id": "8156",
+  "name": "コメリリフォーム角館店",
+  "brand": "コメリリフォーム",
+  "address": "",
+  "prefecture": "岩手県",
+  "tel": "",
+  "lat": null,
+  "lon": null,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8156"
  },
  {
   "id": "1067",
@@ -2796,18 +2796,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8018"
  },
  {
-  "id": "4038",
-  "name": "コメリＰＲＯ鶴岡店",
-  "brand": "コメリPRO",
-  "address": "山形県鶴岡市余慶町１－１",
-  "prefecture": "山形県",
-  "tel": "0235-29-8082",
-  "lat": 38.7448514,
-  "lon": 139.8307484,
-  "goo": "https://goo.gl/maps/EkZKpgchACeDB7c1A",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4038"
- },
- {
   "id": "0218",
   "name": "コメリハード＆グリーン鶴岡店",
   "brand": "コメリハード＆グリーン",
@@ -2818,6 +2806,18 @@
   "lon": 139.8312486,
   "goo": "https://goo.gl/maps/mxdCxmicmGTxKkfm7",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0218"
+ },
+ {
+  "id": "4038",
+  "name": "コメリＰＲＯ鶴岡店",
+  "brand": "コメリPRO",
+  "address": "山形県鶴岡市余慶町１－１",
+  "prefecture": "山形県",
+  "tel": "0235-29-8082",
+  "lat": 38.7448514,
+  "lon": 139.8307484,
+  "goo": "https://goo.gl/maps/EkZKpgchACeDB7c1A",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4038"
  },
  {
   "id": "0645",
@@ -3210,8 +3210,8 @@
   "address": "福島県田村市船引町船引宮ノ前７７－２",
   "prefecture": "福島県",
   "tel": "0247-81-1067",
-  "lat": 37.287372,
-  "lon": 140.6432744,
+  "lat": 37.2866017,
+  "lon": 140.6451108,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1896"
  },
@@ -3708,18 +3708,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0321"
  },
  {
-  "id": "8215",
-  "name": "コメリリフォーム那須塩原店",
-  "brand": "コメリリフォーム",
-  "address": "栃木県那須塩原市下永田５丁目１３８６－１",
-  "prefecture": "栃木県",
-  "tel": "0287-39-2020",
-  "lat": 36.8723945,
-  "lon": 139.9883575,
-  "goo": "https://goo.gl/maps/c1c2meNoPfHeqEA68",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8215"
- },
- {
   "id": "1141",
   "name": "コメリパワー那須塩原店",
   "brand": "コメリパワー",
@@ -3730,6 +3718,18 @@
   "lon": 139.988345,
   "goo": "https://goo.gl/maps/hcdPFBonw2d3DWqY9",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1141"
+ },
+ {
+  "id": "8215",
+  "name": "コメリリフォーム那須塩原店",
+  "brand": "コメリリフォーム",
+  "address": "栃木県那須塩原市下永田５丁目１３８６－１",
+  "prefecture": "栃木県",
+  "tel": "0287-39-2020",
+  "lat": 36.8723945,
+  "lon": 139.9883575,
+  "goo": "https://goo.gl/maps/c1c2meNoPfHeqEA68",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8215"
  },
  {
   "id": "0136",
@@ -4104,18 +4104,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0442"
  },
  {
-  "id": "8216",
-  "name": "コメリリフォームつくば西店",
-  "brand": "コメリリフォーム",
-  "address": "茨城県つくば市下河原崎６３２番地１",
-  "prefecture": "茨城県",
-  "tel": "029-848-0612",
-  "lat": 36.0688949,
-  "lon": 140.0397501,
-  "goo": "https://goo.gl/maps/ADxpFRinzJ7fnM358",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8216"
- },
- {
   "id": "1170",
   "name": "コメリパワーつくば西店",
   "brand": "コメリパワー",
@@ -4128,16 +4116,16 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1170"
  },
  {
-  "id": "8220",
-  "name": "コメリリフォームつくば東店",
+  "id": "8216",
+  "name": "コメリリフォームつくば西店",
   "brand": "コメリリフォーム",
-  "address": "茨城県つくば市さくらの森２５番地４",
+  "address": "茨城県つくば市下河原崎６３２番地１",
   "prefecture": "茨城県",
-  "tel": "029-863-5082",
-  "lat": 36.1066066,
-  "lon": 140.1267957,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8220"
+  "tel": "029-848-0612",
+  "lat": 36.0688949,
+  "lon": 140.0397501,
+  "goo": "https://goo.gl/maps/ADxpFRinzJ7fnM358",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8216"
  },
  {
   "id": "1163",
@@ -4150,6 +4138,18 @@
   "lon": 140.1251145,
   "goo": "https://goo.gl/maps/VypBDrSAQc49DV4j6",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1163"
+ },
+ {
+  "id": "8220",
+  "name": "コメリリフォームつくば東店",
+  "brand": "コメリリフォーム",
+  "address": "茨城県つくば市さくらの森２５番地４",
+  "prefecture": "茨城県",
+  "tel": "029-863-5082",
+  "lat": 36.1066066,
+  "lon": 140.1267957,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8220"
  },
  {
   "id": "0160",
@@ -4248,18 +4248,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1867"
  },
  {
-  "id": "8206",
-  "name": "コメリリフォーム野田店",
-  "brand": "コメリリフォーム",
-  "address": "千葉県野田市泉１－１－２",
-  "prefecture": "千葉県",
-  "tel": "04-7120-8562",
-  "lat": 35.9814127,
-  "lon": 139.8630368,
-  "goo": "https://goo.gl/maps/eCmA59xhf9edatkSA",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8206"
- },
- {
   "id": "1142",
   "name": "コメリパワー野田店",
   "brand": "コメリパワー",
@@ -4270,6 +4258,18 @@
   "lon": 139.8631441,
   "goo": "https://goo.gl/maps/S6tqfszkNdLysG4f7",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1142"
+ },
+ {
+  "id": "8206",
+  "name": "コメリリフォーム野田店",
+  "brand": "コメリリフォーム",
+  "address": "千葉県野田市泉１－１－２",
+  "prefecture": "千葉県",
+  "tel": "04-7120-8562",
+  "lat": 35.9814127,
+  "lon": 139.8630368,
+  "goo": "https://goo.gl/maps/eCmA59xhf9edatkSA",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8206"
  },
  {
   "id": "1892",
@@ -4344,18 +4344,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0443"
  },
  {
-  "id": "1114",
-  "name": "コメリハード＆グリーン茨城町店",
-  "brand": "コメリハード＆グリーン",
-  "address": "茨城県東茨城郡茨城町桜の郷３４０５－１２",
-  "prefecture": "茨城県",
-  "tel": "029-219-2151",
-  "lat": 36.3278963,
-  "lon": 140.4157531,
-  "goo": "https://goo.gl/maps/LdpauH6ZVuzt8Cr37",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1114"
- },
- {
   "id": "8237",
   "name": "コメリリフォーム茨城町店",
   "brand": "コメリリフォーム",
@@ -4366,6 +4354,18 @@
   "lon": 140.3437907,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8237"
+ },
+ {
+  "id": "1114",
+  "name": "コメリハード＆グリーン茨城町店",
+  "brand": "コメリハード＆グリーン",
+  "address": "茨城県東茨城郡茨城町桜の郷３４０５－１２",
+  "prefecture": "茨城県",
+  "tel": "029-219-2151",
+  "lat": 36.3278963,
+  "lon": 140.4157531,
+  "goo": "https://goo.gl/maps/LdpauH6ZVuzt8Cr37",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1114"
  },
  {
   "id": "0480",
@@ -4510,6 +4510,18 @@
   "lon": 140.2439219,
   "goo": "https://goo.gl/maps/Pkg3HB7K9ejUTMjj9",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8451"
+ },
+ {
+  "id": "8238",
+  "name": "コメリリフォーム鉾田塔ヶ崎店",
+  "brand": "コメリリフォーム",
+  "address": "茨城県鉾田市塔ケ崎１０９１番地１０９１",
+  "prefecture": "茨城県",
+  "tel": "0291-34-1151",
+  "lat": 36.1547537,
+  "lon": 140.5024788,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8238"
  },
  {
   "id": "1062",
@@ -4704,18 +4716,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0372"
  },
  {
-  "id": "1822",
-  "name": "コメリハード＆グリーン白岡店",
-  "brand": "コメリハード＆グリーン",
-  "address": "埼玉県白岡市小久喜１１３０",
-  "prefecture": "埼玉県",
-  "tel": "0480-91-7030",
-  "lat": 36.0169622,
-  "lon": 139.6696736,
-  "goo": "https://goo.gl/maps/6FnPhjisFRa4gUBU9",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1822"
- },
- {
   "id": "8227",
   "name": "コメリリフォーム白岡店",
   "brand": "コメリリフォーム",
@@ -4726,6 +4726,18 @@
   "lon": 139.6697182,
   "goo": "https://goo.gl/maps/dB66c58UdtWtBu1r6",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8227"
+ },
+ {
+  "id": "1822",
+  "name": "コメリハード＆グリーン白岡店",
+  "brand": "コメリハード＆グリーン",
+  "address": "埼玉県白岡市小久喜１１３０",
+  "prefecture": "埼玉県",
+  "tel": "0480-91-7030",
+  "lat": 36.0169622,
+  "lon": 139.6696736,
+  "goo": "https://goo.gl/maps/6FnPhjisFRa4gUBU9",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1822"
  },
  {
   "id": "0368",
@@ -5520,18 +5532,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0349"
  },
  {
-  "id": "0265",
-  "name": "コメリハード＆グリーン妻沼店",
-  "brand": "コメリハード＆グリーン",
-  "address": "埼玉県熊谷市弥藤吾１１２０番地１",
-  "prefecture": "埼玉県",
-  "tel": "048-567-3887",
-  "lat": 36.2084835,
-  "lon": 139.3718777,
-  "goo": "https://goo.gl/maps/nPoekSoX32J6w87K7",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0265"
- },
- {
   "id": "8201",
   "name": "コメリリフォーム妻沼店",
   "brand": "コメリリフォーム",
@@ -5542,6 +5542,18 @@
   "lon": 139.3717385,
   "goo": "https://goo.gl/maps/6pghfsagET87feDv8",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8201"
+ },
+ {
+  "id": "0265",
+  "name": "コメリハード＆グリーン妻沼店",
+  "brand": "コメリハード＆グリーン",
+  "address": "埼玉県熊谷市弥藤吾１１２０番地１",
+  "prefecture": "埼玉県",
+  "tel": "048-567-3887",
+  "lat": 36.2084835,
+  "lon": 139.3718777,
+  "goo": "https://goo.gl/maps/nPoekSoX32J6w87K7",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0265"
  },
  {
   "id": "0354",
@@ -7140,16 +7152,16 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0777"
  },
  {
-  "id": "8229",
-  "name": "コメリリフォーム愛川店",
-  "brand": "コメリリフォーム",
+  "id": "1318",
+  "name": "コメリハード＆グリーン愛川店",
+  "brand": "コメリハード＆グリーン",
   "address": "神奈川県愛甲郡愛川町田代字戸倉９３",
   "prefecture": "神奈川県",
   "tel": "046-280-0321",
-  "lat": 35.5269087,
-  "lon": 139.2936949,
-  "goo": "https://goo.gl/maps/VQYrdnriJTr5n1dw5",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8229"
+  "lat": 35.526891,
+  "lon": 139.293562,
+  "goo": "https://goo.gl/maps/zban7qgPZ92TSpYj9",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1318"
  },
  {
   "id": "0778",
@@ -7164,16 +7176,16 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=0778"
  },
  {
-  "id": "1318",
-  "name": "コメリハード＆グリーン愛川店",
-  "brand": "コメリハード＆グリーン",
+  "id": "8229",
+  "name": "コメリリフォーム愛川店",
+  "brand": "コメリリフォーム",
   "address": "神奈川県愛甲郡愛川町田代字戸倉９３",
   "prefecture": "神奈川県",
   "tel": "046-280-0321",
-  "lat": 35.526891,
-  "lon": 139.293562,
-  "goo": "https://goo.gl/maps/zban7qgPZ92TSpYj9",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1318"
+  "lat": 35.5269087,
+  "lon": 139.2936949,
+  "goo": "https://goo.gl/maps/VQYrdnriJTr5n1dw5",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8229"
  },
  {
   "id": "1819",
@@ -8166,8 +8178,8 @@
   "address": "富山県富山市石坂６７３番地",
   "prefecture": "富山県",
   "tel": "076-431-6830",
-  "lat": 36.711365,
-  "lon": 137.2006795,
+  "lat": 36.7119577,
+  "lon": 137.1991563,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4201"
  },
@@ -8520,18 +8532,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4202"
  },
  {
-  "id": "4047",
-  "name": "コメリＰＲＯ金沢大友店",
-  "brand": "コメリPRO",
-  "address": "石川県金沢市大友２丁目３１１",
-  "prefecture": "石川県",
-  "tel": "076-238-6512",
-  "lat": 36.743926,
-  "lon": 137.3406731,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4047"
- },
- {
   "id": "8353",
   "name": "コメリリフォーム金沢大友店",
   "brand": "コメリリフォーム",
@@ -8544,16 +8544,16 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8353"
  },
  {
-  "id": "8309",
-  "name": "コメリリフォーム白山店",
-  "brand": "コメリリフォーム",
-  "address": "石川県白山市横江町５２００番地",
+  "id": "4047",
+  "name": "コメリＰＲＯ金沢大友店",
+  "brand": "コメリPRO",
+  "address": "石川県金沢市大友２丁目３１１",
   "prefecture": "石川県",
-  "tel": "076-274-8722",
-  "lat": 34.6627594,
-  "lon": 136.3608013,
-  "goo": "https://goo.gl/maps/2yG4LH2emnKkKFzC7",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8309"
+  "tel": "076-238-6512",
+  "lat": 36.743926,
+  "lon": 137.3406731,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4047"
  },
  {
   "id": "1137",
@@ -8566,6 +8566,18 @@
   "lon": 136.5858571,
   "goo": "https://goo.gl/maps/Aaoc6McpN9ajzvXB9",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1137"
+ },
+ {
+  "id": "8309",
+  "name": "コメリリフォーム白山店",
+  "brand": "コメリリフォーム",
+  "address": "石川県白山市横江町５２００番地",
+  "prefecture": "石川県",
+  "tel": "076-274-8722",
+  "lat": 34.6627594,
+  "lon": 136.3608013,
+  "goo": "https://goo.gl/maps/2yG4LH2emnKkKFzC7",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8309"
  },
  {
   "id": "1254",
@@ -12168,18 +12180,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1522"
  },
  {
-  "id": "4009",
-  "name": "コメリパワー平群店",
-  "brand": "コメリパワー",
-  "address": "奈良県生駒郡平群町大字椿井２４番地",
-  "prefecture": "奈良県",
-  "tel": "0745-49-0711",
-  "lat": 34.6184951,
-  "lon": 135.7103294,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4009"
- },
- {
   "id": "8526",
   "name": "コメリリフォーム平群店",
   "brand": "コメリリフォーム",
@@ -12190,6 +12190,18 @@
   "lon": 135.7103294,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8526"
+ },
+ {
+  "id": "4009",
+  "name": "コメリパワー平群店",
+  "brand": "コメリパワー",
+  "address": "奈良県生駒郡平群町大字椿井２４番地",
+  "prefecture": "奈良県",
+  "tel": "0745-49-0711",
+  "lat": 34.6184951,
+  "lon": 135.7103294,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4009"
  },
  {
   "id": "0817",
@@ -14256,18 +14268,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1710"
  },
  {
-  "id": "4035",
-  "name": "コメリハード＆グリーン今治店",
-  "brand": "コメリハード＆グリーン",
-  "address": "愛媛県今治市古国分１丁目８番６５号",
-  "prefecture": "愛媛県",
-  "tel": "0898-52-3280",
-  "lat": 34.0312446,
-  "lon": 133.0371886,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4035"
- },
- {
   "id": "8720",
   "name": "コメリリフォーム今治店",
   "brand": "コメリリフォーム",
@@ -14278,6 +14278,18 @@
   "lon": 133.0371886,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8720"
+ },
+ {
+  "id": "4035",
+  "name": "コメリハード＆グリーン今治店",
+  "brand": "コメリハード＆グリーン",
+  "address": "愛媛県今治市古国分１丁目８番６５号",
+  "prefecture": "愛媛県",
+  "tel": "0898-52-3280",
+  "lat": 34.0312446,
+  "lon": 133.0371886,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4035"
  },
  {
   "id": "1342",
@@ -16920,18 +16932,6 @@
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=1772"
  },
  {
-  "id": "8827",
-  "name": "コメリリフォーム薩摩川内店",
-  "brand": "コメリリフォーム",
-  "address": "鹿児島県薩摩川内市宮崎町１７１０－１",
-  "prefecture": "鹿児島県",
-  "tel": "0996-25-6513",
-  "lat": 31.813421,
-  "lon": 130.3039789,
-  "goo": "",
-  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8827"
- },
- {
   "id": "4010",
   "name": "コメリパワー薩摩川内店",
   "brand": "コメリパワー",
@@ -16942,6 +16942,18 @@
   "lon": 130.3039789,
   "goo": "",
   "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=4010"
+ },
+ {
+  "id": "8827",
+  "name": "コメリリフォーム薩摩川内店",
+  "brand": "コメリリフォーム",
+  "address": "鹿児島県薩摩川内市宮崎町１７１０－１",
+  "prefecture": "鹿児島県",
+  "tel": "0996-25-6513",
+  "lat": 31.813421,
+  "lon": 130.3039789,
+  "goo": "",
+  "url": "https://www.komeri.com/shop/storeSearch/storeDetail.aspx?id=8827"
  },
  {
   "id": "1697",
